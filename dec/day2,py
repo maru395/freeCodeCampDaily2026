@@ -1,0 +1,9 @@
+def to_snake(camel):
+    # string = ""
+    # for c in camel:
+    #     if c.isupper():
+    #         string += "_" + c.lower()
+    #     else:
+    #         string += c
+    # return string
+    return "".join(c if not c.isupper() else f"_{c.lower()}" for c in camel)
